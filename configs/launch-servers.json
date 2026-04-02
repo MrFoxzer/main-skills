@@ -1,0 +1,34 @@
+{
+  "_description": "Dev server templates for .claude/launch.json - customize paths and ports for your projects",
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "_template": "Static HTML site (npx serve)",
+      "name": "my-static-site",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": ["serve", "-l", "3000", "./path-to-site"],
+      "port": 3000
+    },
+    {
+      "_template": "Vite/React dev server",
+      "name": "my-vite-app",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "dev"],
+      "port": 5173
+    },
+    {
+      "_template": "Python HTTP server",
+      "name": "my-python-server",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": ["-m", "http.server", "8000"],
+      "port": 8000
+    },
+    {
+      "_template": "Next.js dev server",
+      "name": "my-next-app",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "dev"],
+      "port": 3000
+    }
+  ]
+}
